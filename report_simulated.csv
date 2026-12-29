@@ -1,0 +1,4 @@
+Month,Orders,Error_min,Avg_distance_km,Status
+2025-10,1720,2.57,26.5,OK
+2025-11,4089,2.61,26.0,OK
+2025-12,4191,11.36,34.1,"ALERT: error up, distance changed"
